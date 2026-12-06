@@ -1,0 +1,20 @@
+{
+  "name": "conda_package_handling",
+  "package": "conda-package-handling",
+  "version": "1.0.0",
+  "title": "مكتبة conda_package_handling — مكتبة conda_package_handling للغة APL للغة APL",
+  "description": "مكتبة conda_package_handling للغة APL. كلمات عربية للغة APL تلف حزمة conda_package_handling.",
+  "entry": "conda_package_handling_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "conda-package-handling"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "conda_package_handling"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-conda_package_handling"
+}
